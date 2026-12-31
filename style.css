@@ -22,3 +22,7 @@ body{font-size:16px;line-height:1.65}header,main,footer{max-width:1160px}header{
 .review-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.review-book{display:flex;gap:16px;align-items:center;background:#e9eeed;border:1px solid #d6d9d8;border-radius:4px;padding:14px}.review-book h3{font-size:18px;line-height:1.35;margin:4px 0}.review-book p{font-size:14px;margin:4px 0}.review-spine{background:#142e43;color:#b4d3df;width:74px;min-width:74px;height:100px;padding:9px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:space-between;border-left:4px solid #48778a}.review-spine span{font-size:9px;letter-spacing:1px}.review-spine svg{width:100%}@media(max-width:700px){.review-grid{grid-template-columns:1fr}}
 
 .citation-details{margin-top:1.5rem;border-top:1px solid #d5dce1;padding-top:1rem}.citation-details summary{cursor:pointer;color:#315d72;font-weight:600}.citation-details pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:.8rem;background:#eef1f2;padding:1rem;border-radius:4px}
+
+/* v1.17: narrow-screen layout safeguards */
+@media(max-width:700px){.cards[style]{grid-template-columns:minmax(0,1fr)!important}.sectionhead{overflow-wrap:anywhere}.papergrid>*,.feature>*,.topic,.review-book>*{min-width:0}.paperhead h1,.topic h3,.review-book h3{overflow-wrap:anywhere}.research-links a{overflow-wrap:anywhere}}
+@media(max-width:380px){.review-book{gap:10px;padding:10px}.review-spine{width:56px;min-width:56px}.profilelinks a{white-space:normal}}
