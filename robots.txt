@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://phyhcmk.github.io/sitemap.xml
