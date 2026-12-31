@@ -1,3 +1,5 @@
-# Kenneth Hong — academic website
+# Kenneth Hong — Academic website
 
-Release staging repository. Public deployment requires approval.
+Research, publications, teaching and academic biography.
+
+Release candidate staged for review. Public deployment requires approval.
