@@ -26,3 +26,8 @@ body{font-size:16px;line-height:1.65}header,main,footer{max-width:1160px}header{
 /* v1.17: narrow-screen layout safeguards */
 @media(max-width:700px){.cards[style]{grid-template-columns:minmax(0,1fr)!important}.sectionhead{overflow-wrap:anywhere}.papergrid>*,.feature>*,.topic,.review-book>*{min-width:0}.paperhead h1,.topic h3,.review-book h3{overflow-wrap:anywhere}.research-links a{overflow-wrap:anywhere}}
 @media(max-width:380px){.review-book{gap:10px;padding:10px}.review-spine{width:56px;min-width:56px}.profilelinks a{white-space:normal}}
+
+/* v1.18: compact phone homepage */
+@media(max-width:480px){.hero>svg{display:none}.hero{gap:0}}
+@media(max-width:399px){header{gap:12px}header nav{gap:6px 10px;font-size:13px}}
+@media(max-width:379px){.hero h1{font-size:28px}}
